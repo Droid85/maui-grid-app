@@ -11,17 +11,12 @@
              x:Name="OverviewPage">
 
     <Grid>
-        <!-- ======= Основна сітка сторінки ======= -->
         <Grid RowDefinitions="Auto, Auto, *, Auto"
               ColumnDefinitions="3*, 1*">
-
-            <!-- === Шапка === -->
             <Grid Grid.Row="0" Grid.ColumnSpan="2"
                   Padding="10"
                   ColumnDefinitions="*, Auto"
                   BackgroundColor="White">
-
-                <!-- Кнопка бургер -->
                 <Grid Grid.Row="0"
                       ColumnDefinitions="Auto, *"
                       BackgroundColor="White">
@@ -50,7 +45,6 @@
                        />
             </Grid>
 
-            <!-- === Рекламний банер === -->
             <Frame Grid.Row="1" Grid.ColumnSpan="2"
                    BackgroundColor="White"
                    HeightRequest="50"
@@ -60,7 +54,6 @@
                        HorizontalOptions="Center"/>
             </Frame>
 
-            <!-- === Основний контент з прокруткою === -->
             <ScrollView Grid.Row="2" Grid.Column="0" Padding="10">
                 <Grid RowDefinitions="Auto, Auto, Auto" RowSpacing="15">
                     <Label Text="Maine Context"
@@ -69,7 +62,6 @@
                 </Grid>
             </ScrollView>
 
-            <!-- === Права панель навігації === -->
             <Frame Grid.Row="2" Grid.Column="1"
                    BackgroundColor="LightGray"
                    Padding="10" Margin="5">
@@ -80,7 +72,6 @@
                 </Grid>
             </Frame>
 
-            <!-- === Футер === -->
             <Grid Grid.Row="3" Grid.ColumnSpan="2"
                   BackgroundColor="LightSteelBlue"
                   Padding="10">
@@ -90,7 +81,6 @@
             </Grid>
         </Grid>
 
-        <!-- ======= Оверлейне бургер-меню ======= -->
         <Grid x:Name="OverlayMenu"
               BackgroundColor="#80000000"
               IsVisible="False"
